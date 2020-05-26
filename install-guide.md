@@ -41,7 +41,7 @@ alerter.tg.api_key - укажите api-ключ бота
 alerter.tg.default_send_id - id чата в который будут отправляться сообщения. 
 proxy - отредактируйте для использования прокси
 
-\
+
 Если вы не знаете chat.id, сохраните конфигурацию с остальными настройками и запустите tg_echo.py
 
 cd  /opt/SirenaSmith/sirena/
@@ -55,6 +55,4 @@ python3 tg_echo.py
 deactivate
 
 Теперь внесите chat.id в конфигурацию
-
-///
 
