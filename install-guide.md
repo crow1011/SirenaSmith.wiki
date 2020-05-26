@@ -7,6 +7,8 @@ cd /opt
 sudo git clone https://github.com/crow1011/SirenaSmith.git
 
 Установите зависимости: virtualenv python3 python3-pip 
+
+
 Установите nginx
 
 перейдите в директорию
