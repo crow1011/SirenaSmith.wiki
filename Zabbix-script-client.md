@@ -9,6 +9,7 @@ cp . /usr/lib/zabbix/alertscripts/
 Закройте конфигурацию и  установите зависимости
 
 cd /usr/lib/zabbix/alertscripts/
+
 pip3 install -r requirements.txt
 
 Сделайте пробный запуск
